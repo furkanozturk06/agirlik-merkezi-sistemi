@@ -1,0 +1,6 @@
+# Ağırlık Merkezi Sistemi - Python yer istasyonu bağımlılıkları
+# Kurulum:  pip install -r requirements.txt
+# Ardından: python UI.py
+
+PyQt5>=5.15
+pyserial>=3.5
